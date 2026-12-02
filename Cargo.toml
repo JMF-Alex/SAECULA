@@ -1,0 +1,73 @@
+[workspace]
+resolver = "3"
+members = ["apps/*", "crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "UNLICENSED"
+publish = false
+
+[workspace.dependencies]
+saecula-math = { path = "crates/math" }
+saecula-world = { path = "crates/world" }
+saecula-render = { path = "crates/render" }
+saecula-pathfinding = { path = "crates/pathfinding" }
+saecula-sim = { path = "crates/sim" }
+saecula-data = { path = "crates/data" }
+saecula-ai = { path = "crates/ai" }
+saecula-net = { path = "crates/net" }
+
+# egui-wgpu 0.37 pins wgpu 30 and egui-winit 0.37 pins winit 0.30; bump them together.
+wgpu = "30.0.2"
+winit = { version = "0.30.13", features = ["serde"] }
+egui = { version = "0.37.0", features = ["default_fonts"] }
+egui-wgpu = "0.37.0"
+egui-winit = "0.37.0"
+glam = { version = "0.34.3", features = ["bytemuck"] }
+bytemuck = { version = "1.25.2", features = ["derive"] }
+pollster = "1.0.3"
+# No multi_threaded feature: the sim schedule must run single-threaded (ADR-2).
+bevy_ecs = { version = "0.20.1", default-features = false, features = ["std"] }
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.3"
+serde_json = "1.0.154"
+postcard = { version = "1.2.0", default-features = false, features = ["use-std"] }
+thiserror = "2.0.21"
+log = "0.4.35"
+# Audio output (WASAPI on Windows, ALSA on Linux); every sound is synthesised, no files.
+cpal = "0.18.2"
+env_logger = "0.11.12"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# "Pedantic-lite": pedantic, minus the numeric-cast lints that a graphics/fixed-point codebase trips constantly.
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+cast_possible_truncation = "allow"
+cast_possible_wrap = "allow"
+cast_precision_loss = "allow"
+cast_sign_loss = "allow"
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+many_single_char_names = "allow"
+too_many_lines = "allow" # wgpu descriptors are long by nature
+unreadable_literal = "allow" # hex colours read best unseparated
+needless_pass_by_value = "allow" # bevy systems take Res/Query by value by design
+too_many_arguments = "allow" # bevy systems take their resources as parameters
+
+[profile.dev.package."*"]
+opt-level = 2
+
+# Our own crates get light optimisation in dev so 500 units stay smooth in debug builds.
+[profile.dev]
+opt-level = 1
+
+# Prod (shipped) builds.
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

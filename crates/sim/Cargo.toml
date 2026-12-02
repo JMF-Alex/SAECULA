@@ -1,0 +1,17 @@
+[package]
+name = "saecula-sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+saecula-math.workspace = true
+saecula-world.workspace = true
+saecula-pathfinding.workspace = true
+saecula-data.workspace = true
+bevy_ecs.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

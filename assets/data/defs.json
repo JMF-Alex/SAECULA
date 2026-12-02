@@ -1,0 +1,172 @@
+{
+  "gather": { "ticks_per_unit": 40, "carry": 15 },
+  "income_ticks": 100,
+  "ages": [
+    { "name": "Settlement Age" },
+    { "name": "Copper Age", "cost": { "food": 300, "wood": 100 }, "research_ticks": 600 },
+    { "name": "Bronze Age", "cost": { "food": 450, "wood": 200 }, "research_ticks": 700 },
+    { "name": "Iron Age", "cost": { "food": 600, "wood": 300 }, "research_ticks": 800 },
+    { "name": "Classical Age", "cost": { "food": 800, "wood": 400 }, "research_ticks": 900 },
+    { "name": "Imperial Age", "cost": { "food": 1000, "wood": 500 }, "research_ticks": 1000 },
+    { "name": "Feudal Age", "cost": { "food": 1200, "wood": 650 }, "research_ticks": 1100 },
+    { "name": "Gunpowder Age", "cost": { "food": 1400, "wood": 800 }, "research_ticks": 1200 },
+    { "name": "Age of Sail", "cost": { "food": 1600, "wood": 1000 }, "research_ticks": 1300 },
+    { "name": "Industrial Age", "cost": { "food": 1900, "wood": 1200 }, "research_ticks": 1400 },
+    { "name": "Steel Age", "cost": { "food": 2200, "wood": 1400 }, "research_ticks": 1500 },
+    { "name": "Atomic Age", "cost": { "food": 2500, "wood": 1700 }, "research_ticks": 1600 },
+    { "name": "Information Age", "cost": { "food": 2800, "wood": 2000 }, "research_ticks": 1700 },
+    { "name": "Signal Age", "cost": { "food": 3200, "wood": 2400 }, "research_ticks": 1800 }
+  ],
+  "units": [
+    {
+      "name": "worker", "look": "worker", "hp": 40, "speed": 100, "sight": 6, "worker": true,
+      "cost": { "food": 50 }, "train_ticks": 160,
+      "attack": { "damage": 3, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "spearman", "look": "spearman", "hp": 90, "speed": 96, "sight": 7,
+      "cost": { "food": 60, "wood": 20 }, "train_ticks": 200,
+      "attack": { "damage": 8, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "archer", "look": "archer", "age": 1, "hp": 50, "speed": 100, "sight": 8,
+      "cost": { "food": 30, "wood": 50 }, "train_ticks": 200,
+      "attack": { "damage": 5, "range": 5120, "cooldown": 30 }
+    },
+    {
+      "name": "swordsman", "look": "swordsman", "age": 3, "hp": 130, "speed": 96, "sight": 7,
+      "cost": { "food": 70, "wood": 40 }, "train_ticks": 220,
+      "attack": { "damage": 12, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "horseman", "look": "cavalry", "age": 4, "hp": 150, "speed": 160, "sight": 8,
+      "cost": { "food": 100, "wood": 60 }, "train_ticks": 240,
+      "attack": { "damage": 10, "range": 1024, "cooldown": 18 }
+    },
+    {
+      "name": "legionary", "look": "swordsman", "age": 5, "hp": 170, "speed": 100, "sight": 7,
+      "cost": { "food": 80, "wood": 50 }, "train_ticks": 220,
+      "attack": { "damage": 14, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "knight", "look": "cavalry", "age": 6, "hp": 260, "speed": 150, "sight": 8,
+      "cost": { "food": 150, "wood": 100 }, "train_ticks": 280,
+      "attack": { "damage": 18, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "musketeer", "look": "gunner", "age": 7, "hp": 120, "speed": 96, "sight": 8,
+      "cost": { "food": 90, "wood": 70 }, "train_ticks": 240,
+      "attack": { "damage": 22, "range": 6144, "cooldown": 40 }
+    },
+    {
+      "name": "cannon", "look": "cannon", "age": 8, "hp": 200, "speed": 60, "sight": 10,
+      "cost": { "food": 150, "wood": 200 }, "train_ticks": 320,
+      "attack": { "damage": 60, "range": 9216, "cooldown": 80 }
+    },
+    {
+      "name": "rifleman", "look": "gunner", "age": 9, "hp": 150, "speed": 100, "sight": 9,
+      "cost": { "food": 100, "wood": 80 }, "train_ticks": 240,
+      "attack": { "damage": 28, "range": 7168, "cooldown": 30 }
+    },
+    {
+      "name": "tank", "look": "tank", "age": 11, "hp": 900, "speed": 110, "sight": 9,
+      "cost": { "food": 300, "wood": 400 }, "train_ticks": 400,
+      "attack": { "damage": 70, "range": 7168, "cooldown": 50 }
+    },
+    {
+      "name": "chariot", "look": "chariot", "age": 2, "hp": 140, "speed": 150, "sight": 8,
+      "cost": { "food": 90, "wood": 60 }, "train_ticks": 240,
+      "attack": { "damage": 9, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "clansman", "look": "swordsman", "age": 3, "hp": 160, "speed": 104, "sight": 7,
+      "cost": { "food": 60, "wood": 40 }, "train_ticks": 220,
+      "attack": { "damage": 14, "range": 1024, "cooldown": 20 }
+    },
+    {
+      "name": "horse_archer", "look": "horse_archer", "age": 4, "hp": 110, "speed": 170, "sight": 9,
+      "cost": { "food": 90, "wood": 80 }, "train_ticks": 240,
+      "attack": { "damage": 7, "range": 4096, "cooldown": 25 }
+    },
+    {
+      "name": "sharpshooter", "look": "gunner", "age": 9, "hp": 130, "speed": 100, "sight": 11,
+      "cost": { "food": 110, "wood": 90 }, "train_ticks": 260,
+      "attack": { "damage": 34, "range": 8192, "cooldown": 35 }
+    },
+    {
+      "name": "drone", "look": "drone", "age": 13, "hp": 120, "speed": 220, "sight": 12,
+      "cost": { "food": 200, "wood": 250 }, "train_ticks": 300,
+      "attack": { "damage": 40, "range": 5120, "cooldown": 20 }
+    }
+  ],
+  "buildings": [
+    {
+      "name": "town_center", "size": 3, "hp": 4000, "height": 3,
+      "cost": { "wood": 300 }, "build_ticks": 1200, "trains": ["worker"], "drop_off": true
+    },
+    {
+      "name": "barracks", "size": 2, "hp": 1200, "height": 2,
+      "cost": { "wood": 150 }, "build_ticks": 500,
+      "trains": ["spearman", "archer", "chariot", "swordsman", "clansman", "legionary", "musketeer", "rifleman", "sharpshooter"]
+    },
+    {
+      "name": "farm", "age": 3, "size": 2, "hp": 300, "height": 1,
+      "cost": { "wood": 60 }, "build_ticks": 300, "income": { "food": 10 }
+    },
+    {
+      "name": "lumber_camp", "age": 2, "size": 2, "hp": 300, "height": 1,
+      "cost": { "food": 40, "wood": 40 }, "build_ticks": 300, "income": { "wood": 8 }
+    },
+    {
+      "name": "stable", "age": 4, "size": 2, "hp": 700, "height": 2,
+      "cost": { "wood": 200 }, "build_ticks": 600, "trains": ["horseman", "horse_archer", "knight"]
+    },
+    {
+      "name": "workshop", "age": 8, "size": 3, "hp": 1000, "height": 2,
+      "cost": { "wood": 400 }, "build_ticks": 800, "trains": ["cannon", "tank", "drone"]
+    }
+  ],
+  "techs": [
+    { "name": "baskets", "age": 1, "at": "town_center", "cost": { "food": 100, "wood": 50 }, "research_ticks": 300, "carry": 5 },
+    { "name": "bronze_weapons", "age": 2, "at": "barracks", "cost": { "food": 150, "wood": 100 }, "research_ticks": 400, "units": ["spearman", "archer", "swordsman"], "damage": 2 },
+    { "name": "iron_armor", "age": 3, "at": "barracks", "cost": { "food": 200, "wood": 150 }, "research_ticks": 500, "units": ["spearman", "swordsman", "legionary"], "hp": 25 },
+    { "name": "horse_breeding", "age": 4, "at": "stable", "cost": { "food": 250, "wood": 150 }, "research_ticks": 500, "units": ["horseman", "knight"], "hp": 40 },
+    { "name": "plate_armor", "age": 6, "at": "barracks", "cost": { "food": 300, "wood": 250 }, "research_ticks": 600, "units": ["spearman", "archer", "swordsman", "legionary"], "hp": 40 },
+    { "name": "wheelbarrow", "age": 6, "at": "town_center", "cost": { "food": 300, "wood": 200 }, "research_ticks": 500, "carry": 5 },
+    { "name": "ballistics", "age": 8, "at": "workshop", "cost": { "food": 400, "wood": 400 }, "research_ticks": 600, "units": ["cannon"], "damage": 20 },
+    { "name": "rifling", "age": 9, "at": "barracks", "cost": { "food": 400, "wood": 300 }, "research_ticks": 600, "units": ["musketeer", "rifleman"], "damage": 8 },
+    { "name": "composite_armor", "age": 11, "at": "workshop", "cost": { "food": 600, "wood": 600 }, "research_ticks": 700, "units": ["tank"], "hp": 300 },
+    { "name": "signal_networks", "age": 13, "at": "workshop", "cost": { "food": 800, "wood": 800 }, "research_ticks": 800, "units": ["tank", "drone"], "damage": 15 }
+  ],
+  "civs": [
+    {
+      "name": "riverfolk", "description": "Farmers of the great rivers. Workers carry 3 more; +150 food at the start. Unique: chariot.",
+      "start": { "food": 150 }, "bonus": { "carry": 3 }, "units": ["chariot"]
+    },
+    {
+      "name": "highlanders", "description": "Hill clans. Spearmen, swordsmen and legionaries +15 hp; +100 wood at the start. Unique: clansman.",
+      "start": { "wood": 100 }, "bonus": { "units": ["spearman", "swordsman", "legionary"], "hp": 15 }, "units": ["clansman"]
+    },
+    {
+      "name": "steppe_clans", "description": "Riders of the open plains. Horsemen and knights +3 damage; +50 food and wood at the start. Unique: horse archer.",
+      "start": { "food": 50, "wood": 50 }, "bonus": { "units": ["horseman", "knight"], "damage": 3 }, "units": ["horse_archer"]
+    },
+    {
+      "name": "glass_republic", "description": "A city of lenses and signals. Archers, musketeers, riflemen and drones +3 damage; +100 wood at the start. Unique: sharpshooter.",
+      "start": { "wood": 100 }, "bonus": { "units": ["archer", "musketeer", "rifleman", "drone"], "damage": 3 }, "units": ["sharpshooter"]
+    }
+  ],
+  "nodes": [
+    { "name": "berries", "resource": "food", "amount": 1000, "size": 2, "max_workers": 6 },
+    { "name": "tree", "resource": "wood", "amount": 500 },
+    { "name": "stone", "resource": "stone", "amount": 500000, "size": 2, "max_workers": 6 },
+    { "name": "gold", "resource": "gold", "amount": 500000, "size": 2, "max_workers": 6 },
+    { "name": "iron", "resource": "iron", "amount": 500000, "size": 2, "max_workers": 6 }
+  ],
+  "start": {
+    "resources": { "food": 200, "wood": 250 },
+    "building": "town_center",
+    "unit": "worker",
+    "units": 4
+  }
+}

@@ -1,0 +1,5 @@
+# Hash iteration order is random per process; it would break lockstep determinism (see ARCHITECTURE §3).
+disallowed-types = [
+    { path = "std::collections::HashMap", reason = "nondeterministic order; use BTreeMap" },
+    { path = "std::collections::HashSet", reason = "nondeterministic order; use BTreeSet" },
+]

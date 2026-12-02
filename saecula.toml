@@ -1,0 +1,29 @@
+# SAECULA runtime config. Missing keys fall back to defaults.
+resolution = [1280, 720]
+vsync = true
+edge_scroll = true
+# UDP port used by `saecula --host`.
+port = 27015
+# Relay server for `--host-room` / `--join-room`, as "host:port" (run apps/relay somewhere public).
+relay = ""
+# Public STUN server for peer-to-peer games (it only tells you your public address).
+stun = "stun.l.google.com:19302"
+# Civilisation to play: riverfolk, highlanders, steppe_clans, glass_republic, or "" for random.
+# Sound effects and music volume, 0-100.
+volume = 70
+music = 40
+# Computer opponents (1-7) and players in a hosted game (2-8).
+opponents = 1
+players = 2
+# Borderless fullscreen.
+fullscreen = false
+# Custom map (file name in maps/) to play against the computer; "" for a generated map.
+map = ""
+
+# Keys (winit key codes; the arrow keys always scroll too).
+[keys]
+up = "KeyW"
+down = "KeyS"
+left = "KeyA"
+right = "KeyD"
+stop = "KeyH"

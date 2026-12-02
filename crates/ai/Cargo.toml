@@ -1,0 +1,15 @@
+[package]
+name = "saecula-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+saecula-data.workspace = true
+saecula-math.workspace = true
+saecula-sim.workspace = true
+saecula-world.workspace = true
+
+[lints]
+workspace = true

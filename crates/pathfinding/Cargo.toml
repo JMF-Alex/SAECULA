@@ -1,0 +1,12 @@
+[package]
+name = "saecula-pathfinding"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+saecula-math.workspace = true
+
+[lints]
+workspace = true
